@@ -167,9 +167,9 @@ public class StarfleetManager {
         }
     }
 
-    List> rankEntries = new ArrayList<>(rankCounts.entrySet());
+    List<Map.Entry<OfficerRank, Integer>> rankEntries = new ArrayList<>(rankCounts.entrySet());
 
-    Collections.sort(rankEntries, new Comparator>() {
+    Collections.sort(rankEntries, new Comparator<Map.Entry<OfficerRank, Integer>>() {
         @Override
         public int compare(Map.Entry<OfficerRank, Integer> e1, Map.Entry<OfficerRank, Integer> e2) {
             int countCompare = Integer.compare(e1.getValue(), e2.getValue());
@@ -181,5 +181,6 @@ public class StarfleetManager {
     });
 
     return rankEntries;
+}
 }
 

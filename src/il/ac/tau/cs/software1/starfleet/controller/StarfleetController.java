@@ -43,7 +43,7 @@ public class StarfleetController {
 
 	// The user filled the "Commission Ship" form
 	public void commission(ShipForm form) {
-		String name = form.getName();
+		String name = form.name;
 		if (name == null || name.isBlank()) {
 			view.showError("A ship must have a name");
 			return;

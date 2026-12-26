@@ -1,7 +1,6 @@
 package il.ac.tau.cs.software1.starfleet.model;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.fail;
 
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -49,9 +48,7 @@ class AverageAgeOfOfficersTest {
         assertEquals(36.0f, StarfleetManager.getAverageAgeOfFleetOfficers(fleet));
     }
 
-    // TODO (Question 10): replace this test with a test of your own, which fails because of
-    // the bug. Give it a name that says what it checks. You may add more than one test.
-    @Test
+    // Regression test: the average is not a whole number, so integer division gives a wrong result
     @Test
     void q10_nonIntegerAverageAge() {
         List<Spaceship> fleet = new ArrayList<>();
